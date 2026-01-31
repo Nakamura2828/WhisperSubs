@@ -1,0 +1,20 @@
+# Core ML dependencies
+torch>=2.0.0
+transformers>=4.30.0
+accelerate>=0.20.0
+
+# Audio processing
+pydub>=0.25.1
+
+# Optional: Vocal isolation (use --isolate-vocals flag)
+# Improves transcription quality for content with heavy background music
+demucs
+soundfile  # Required for demucs WAV output on Windows
+
+# Optional: CUDA support (automatically used if available)
+# Install separately: https://pytorch.org/get-started/locally/
+
+# Note: You also need FFmpeg installed on your system
+# Windows: Download from https://ffmpeg.org/download.html
+# Linux: sudo apt-get install ffmpeg
+# macOS: brew install ffmpeg
