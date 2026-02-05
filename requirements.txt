@@ -6,10 +6,22 @@ accelerate>=0.20.0
 # Audio processing
 pydub>=0.25.1
 
+# Subtitle output (ASS format with speaker support)
+pysubs2>=1.8.0
+
 # Optional: Vocal isolation (use --isolate-vocals flag)
 # Improves transcription quality for content with heavy background music
 demucs
 soundfile  # Required for demucs WAV output on Windows
+
+# Optional: Voice Activity Detection (use --use-vad flag)
+silero-vad
+
+# Kotoba Whisper v2.2 dependencies (for diarization and punctuation)
+# These are typically pre-installed in the 'whisper' conda environment
+# pyannote.audio>=3.1  # Requires HuggingFace login
+# punctuators==0.0.5
+# diarizers
 
 # Optional: CUDA support (automatically used if available)
 # Install separately: https://pytorch.org/get-started/locally/
